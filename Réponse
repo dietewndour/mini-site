@@ -1,0 +1,31 @@
+Réponses aux Questions de TP — Git & GitHub
+1. Différence entre Git et GitHub
+•	Git est un logiciel de contrôle de version installé localement sur ton ordinateur. Il permet de suivre les modifications de ton code.
+•	GitHub est une plateforme web qui héberge des dépôts Git en ligne, facilitant le partage et la collaboration.
+________________________________________
+2. À quoi sert git init ?
+Elle initialise un nouveau dépôt Git dans le dossier courant. Elle crée un dossier caché .git/ qui contient toute l'histoire du projet.
+bash
+git init
+________________________________________
+3. Commande pour envoyer un projet sur GitHub
+Plusieurs commandes sont nécessaires :
+bash
+git add .                          # Ajouter tous les fichiers
+git commit -m "premier commit"    # Créer un commit
+git remote add origin <URL>       # Lier au dépôt GitHub
+git push -u origin main           # Envoyer sur GitHub
+________________________________________
+4. Pourquoi utilise-t-on les branches ?
+Les branches permettent de :
+•	Travailler sur une nouvelle fonctionnalité sans toucher au code principal
+•	Collaborer à plusieurs sans conflits
+•	Tester des idées et les fusionner (merge) seulement si elles fonctionnent
+________________________________________
+5. Commande pour voir l'historique des commits
+bash
+git log
+Version plus lisible :
+bash
+git log --oneline --graph
+
